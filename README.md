@@ -225,23 +225,6 @@ The credit risk model has been trained and validated on historical loan data wit
 - All monetary inputs should be in appropriate units (e.g., annual income)
 - The application is designed for demonstration and educational purposes
 
-## 🤝 Contributing
-
-1. Fork the repository
-2. Create a feature branch
-3. Make your changes
-4. Add tests if applicable
-5. Submit a pull request
-
-
-## 📄 License
-
-This project is part of a machine learning course and is intended for educational purposes.
-
-## 🙏 Acknowledgments
-
-- Built as part of Codebasics ML Course
-- Uses industry-standard practices for credit risk modeling
-- Inspired by real-world financial technology applications
+## THANK YOU
 
 ---
